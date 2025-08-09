@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vender</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+body{
+     font-family:'Poppins', sans-serif;
+     
+}
+.navbar {
+      background-color: #3c003c;
+      padding:  20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100px;
+      border-radius: 20px;
+    }
+    .logo{
+        width: 70px;
+        height: 50px;
+    }
+    .logo img {
+   width: 150px;
+   height: 90px;
+   margin-bottom: 10px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+      padding: 5px;
+      border-radius: 20px;
+    position: absolute;
+      width: 200px;
+      height: 30px;
+      font-size: 20px;
+      background-color: #3c003c;
+      color: white;
+      border:2px solid whitesmoke ;
+      right: 100px;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    position: relative;
+    color: whitesmoke;
+    margin-top: 25px;
+    left: 190px;
+}
+.box{
+    background-image: url("handshake.jpg");
+    width: 80%;
+    height: 500px;
+    background-position: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-position: center;
+    margin-left: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.box h1{
+    font-size: 100px;
+    color: whitesmoke;
+}
+.hand p{
+    font-size: 25px;
+    color: #3c003c;
+    text-align: center;
+    width: 1000px;
+    margin-left: 250px;
+}
+ .form-container {
+      background:#e6d6f2;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 700px;
+      height: 700px;
+      margin-left: 400px;
+    }
+    h1, p {
+      text-align: center;
+      color: #3c003c;
+      margin: 0 0 10px;
+    }
+    input, textarea {
+      width: 400px;
+      padding: 10px;
+      margin: 8px 0;
+      border: 2px solid #3c003c ;
+      border-radius: 4px;
+      font-size: 14px;
+      margin-left: 150px;
+      cursor: not-allowed;
+      opacity: 0.7;
+      
+    }
+    /* input,textarea.enabled{
+        opacity: 1;
+        cursor: pointer;
+    } */
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      margin: 8px 0;
+      gap: 40px;
+    }
+    .checkbox-group label {
+      margin-left: 8px;
+      font-size: 14px;
+      color: #3c003c;
+    }
+     .checkbox-group1 {
+      display: flex;
+      align-items: center;
+      border: 2px solid #3c003c;
+      width: 400px;
+      height: 50px;
+      margin-left: 150px;
+      border-radius: 10px;
+      gap: 30px;
+}
+    .checkbox-group1 label {
+      /* margin-left: 8px; */
+      font-size: 14px;
+      position: relative;
+      right: 100px;
+      color:#3c003c ;
+    }
+    
+    button {
+      width: 300px;
+      padding: 10px;
+      background: #3c003c;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: not-allowed;
+      opacity: 0.6;
+     margin-left: 200px;
+     margin-top: 40px;
+    }
+    button.enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+#terms{
+    width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+}
+#robot{
+     width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+    right: 150px;
+    position: relative;
+}
+.checkbox-group1 img{
+    width: 30px;
+    height: 30px;
+}
+.footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 95%;
+      height: 350px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  margin-top: 10px;
+  gap: 70px;
+  margin-left: 30px;
+  padding: 10px;
+  
+}
+.icon2 img{
+  width: 150px;
+  height: 200px;
+  margin-top: 50px;
+}
+.footer-img img{
+  width: 150px;
+  height: 250px;
+  margin-top: 50px;
+}
+.icon-content{
+  display: flex;
+  gap: 10px;
+}
+.icon-content h2{
+  position: relative;
+  bottom: 30px;
+}
+.content2{
+  line-height: 1;
+  
+}
+.touch img{
+  width: 50px;
+  height: 50px;
+}
+.touch{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+@media(max-width:768px){
+  body{
+     font-family:'Poppins', sans-serif;
+     
+}
+.navbar {
+      /* background-color: #3c003c; */
+      /* padding:  10px; */
+      display: flex;
+      flex-direction: column;
+    width:768px;
+      align-items: center;
+      justify-content: space-between;
+      height: 50px;
+      border-radius: 20px;
+      align-items: flex-start;
+    
+    }
+    .logo{
+        display: none;
+        opacity: 0;
+    }
+    
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      /* margin: 0 15px; */
+      font-size: 14px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+     display: none;
+     opacity: 0;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    display: none;
+    opacity: 0;
+}
+
+
+.box{
+    background-image: url("handshake.jpg");
+    width: 300px;
+    height: 300px;
+    background-position: cover;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-position: center;
+    /* margin-left: 140px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    position: absolute;
+}
+.box h1{
+    font-size: 20px;
+    color: whitesmoke;
+}
+.hand p{
+    font-size: 10px;
+    color: #3c003c;
+    text-align: center;
+    width: 300px;
+    position: relative;
+    margin-top: 430px;
+    right: 200px;
+}
+ .form-container {
+      background:#e6d6f2;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 400px;
+      height: 700px;
+      /* margin-left: 400px; */
+      position: relative;
+      right: 400px;
+    }
+    h1, p {
+      text-align: center;
+      color: #3c003c;
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+    input, textarea {
+      width: 200px;
+      padding: 10px;
+      margin: 8px 0;
+      border: 2px solid #3c003c ;
+      border-radius: 4px;
+      font-size: 14px;
+      margin-left: 50px;
+      cursor: not-allowed;
+      opacity: 0.7;
+      
+    }
+    /* input,textarea.enabled{
+        opacity: 1;
+        cursor: pointer;
+    } */
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      margin: 8px 0;
+      /* gap: 40px; */
+    }
+    .checkbox-group label {
+      margin-left: 8px;
+      font-size: 10px;
+      color: #3c003c;
+    }
+     .checkbox-group1 {
+      display: flex;
+      align-items: center;
+      border: 2px solid #3c003c;
+      width: 300px;
+      height: 50px;
+      margin-left: 30px;
+      border-radius: 10px;
+      gap: 30px;
+}
+    .checkbox-group1 label {
+      /* margin-left: 8px; */
+      font-size: 10px;
+      position: relative;
+      right: 100px;
+      color:#3c003c ;
+    }
+    
+    button {
+      width: 100px;
+      padding: 10px;
+      background: #3c003c;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: not-allowed;
+      opacity: 0.6;
+     margin-left: 100px;
+     margin-top: 40px;
+    }
+    button.enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+#terms{
+    width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+}
+#robot{
+     width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+    right: 150px;
+    position: relative;
+}
+.checkbox-group1 img{
+    width: 30px;
+    height: 30px;
+}
+.footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 500px;
+      height: 200px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  margin-top: 100px;
+  /* margin-top: 150px; */
+  /* right: 10px; */
+  /* gap: 70px; */
+  /* margin-left: 30px; */
+  /* padding: 10px;
+   */
+
+}
+.icon2 img{
+  display: none;
+}
+.footer-img img{
+display: none;
+}
+.icon-content{
+  display: flex;
+  font-size: 10px;
+  position: relative;
+  right: 150px;
+  /* gap: 10px; */
+}
+.icon-content h2{
+  position: relative;
+  /* bottom: 30px; */
+  font-size: 10px;
+  margin-top: 10px;
+}
+.content h3{
+  font-size: 10px;
+  position: relative;
+  right: 70px;
+}
+.content1 h3{
+  font-size: 10px;
+  position: relative;
+  right: 70px;
+}
+.content2 h3{
+  font-size: 10px;
+}
+.touch img{
+  display: none;
+}
+.touch{
+ display: none;
+}
+ } </style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo"><img src="logo3.png" alt="logo"></div>
+    <div class="nav-links">
+      <a href="index.html" class="home">Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"><i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <a href="login.html">
+    <div class="profile-icon"><i class="fa-solid fa-circle-user"></i></div>
+  </a>
+  </div>
+    <div class="box">
+        <h1>Vendor Registration</h1>
+    </div>
+    <div class="hand">
+        <p>Organising fantastic events is not possible without the contributions of a fantastic team.At Funner Event,we pride ourselves on working with dependable vendors.We are always looking to add to our list ofvendors.If you want your bussiness to be associated with a recognized international brand that leading global businesses count on,fill out the form below:  </p>
+    </div>
+      <div class="form-container">
+    <h1>Register Your Business With Funner Event</h1>
+    <p>Let's join hands and touch new heights of success!</p>
+    <form id="regForm">
+      <input type="text" placeholder="Name" disabled />
+      <input type="email" placeholder="E mail" disabled />
+      <input type="tel" placeholder="Mobile No" disabled />
+      <input type="text" placeholder="Company Name" disabled />
+      <input type="text" placeholder="Event Service Category" disabled />
+      <textarea placeholder="Business Description" rows="5" disabled></textarea>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="terms" disabled />
+        <label for="terms">I Accept All Terms & Conditions</label>
+      </div>
+      <div class="checkbox-group1">
+        <input type="checkbox" id="robot" disabled />
+        <label for="robot">I Am Not a Robot</label>
+        <img src="robort.jpg" alt="ropot">
+      </div>
+
+      <button type="submit" id="submitBtn" disabled>Register Now</button>
+    </form>
+  </div>
+  <div class="footer">
+    <div class="icon2">
+        <img src="logo3.png" alt="logo">
+    </div>
+    <div class="content">
+        <h3>Home</h3>
+        <h3>Events</h3>
+        <h3>Become a vector</h3>
+        <h3>About Us</h3>
+        <h3>Contact Us</h3>
+    </div>
+    <div class="content1">
+        <h3>Our Services</h3>
+        <h3>Wedding Events</h3>
+        <h3>Corporate Events</h3>
+        <h3>Entertainment Events</h3>
+        <h3>Sports Events</h3>
+        <h3>All Type Of Family Events</h3>
+    </div>
+    <div class="footer-img">
+        <img src="25ff8f45e3721afaab7c15cc79e74742(1).jpg" alt="image">
+    </div>
+    <div class="content2">
+        <h3>Contact:</h3>
+        <div class="icon-content">
+        <i class="fa-solid fa-location-dot"></i><h3>21,Amman Nagar, <br> RMK Road,Karur-26</h3>
+</div>
+        <div class="icon-content">
+        <i class="fa-solid fa-phone"></i><h3>Phone:+921556214566</h3>
+</div>
+        <div class="icon-content">
+        <i class="fa-regular fa-envelope"></i><h3>E-mail-Funnerevent.in</h3>
+    </div>
+    <h3>Get in Touch</h3>
+        <div class="touch">
+        
+        <img src="whatsapp-icon-free-png.webp" alt="whatsapp">
+        <img src="youtupe1.webp" alt="youtupe">
+        <img src="insta.png" alt="insta">
+        <img src="facebook-logo-hd-clipart-5.png" alt="facebook">
+    </div>
+    </div>
+</div>
+
+<script>
+    const form = document.getElementById('regForm');
+    const submitBtn = document.getElementById('submitBtn');
+
+    form.addEventListener('input', () => {
+      const inputs = form.querySelectorAll('input[type="text"], input[type="email"], input[type="tel"], textarea');
+      const allFilled = Array.from(inputs).every(input => input.value.trim() !== '');
+      const termsChecked = document.getElementById('terms').checked;
+      const robotChecked = document.getElementById('robot').checked;
+
+      if (allFilled && termsChecked && robotChecked) {
+        submitBtn.disabled = false;
+        submitBtn.classList.add('enabled');
+      } else {
+        submitBtn.disabled = true;
+        submitBtn.classList.remove('enabled');
+      }
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert("Form submitted!");
+    });
+
+</script>
+</body>
+</html>

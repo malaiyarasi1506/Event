@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+img {
+  --s: 20px; /* size of the frame */
+  --g: 10px; /* gap */
+  --c: #FA6900;
+  padding: calc(var(--g) + var(--s));
+  background: radial-gradient(farthest-side,var(--c) 97%, #0000) 0 0 / calc(2*var(--s)) calc(2*var(--s)) round;
+  mask: conic-gradient(from 90deg at calc(2*var(--s)) calc(2*var(--s)), #0000 25%, #000 0) calc(-1*var(--s)) calc(-1*var(--s)), linear-gradient(#000 0 0) content-box;
+}
+    </style>
+</head>
+<body>
+    <img src="facebook-logo-hd-clipart-5.png" class="rounded-frame" />
+</body>
+</html>

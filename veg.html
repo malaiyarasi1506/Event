@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veg</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body{
+              font-family:'Poppins', sans-serif;
+        }
+.navbar {
+      background-color: #3c003c;
+      padding:  20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100px;
+      border-radius: 20px;
+      /* margin-top: 50px; */
+    }
+    .logo{
+        width: 70px;
+        height: 50px;
+    }
+    .logo img {
+   width: 150px;
+   height: 90px;
+   margin-bottom: 10px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+      padding: 5px;
+      border-radius: 20px;
+    position: absolute;
+      width: 200px;
+      height: 30px;
+      font-size: 20px;
+      background-color: #3c003c;
+      color: white;
+      border:2px solid whitesmoke ;
+      right: 100px;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    position: relative;
+    color: whitesmoke;
+    margin-top: 15px;
+    left: 190px;
+    
+}
+.container{
+    display: flex;
+}
+.card{
+    
+    width: 500px;
+    height: 600px;
+    background-color: #e6d6f2;
+    box-shadow: 2px 2px 2px 2px rgba(0,0,0,0.3);
+    gap: 80px;
+    color: #3c003c;
+    padding: 20px;
+    margin-left: 100px;
+    border-radius: 20px;
+    
+}
+.morning{
+    display: flex;
+     gap: 80px;
+}
+.breakfast img{
+    width: 200px;
+    height: 100px;
+    margin-top: 40px;
+}
+.breakfast{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+}
+h1{
+    text-align: center;
+    color: #3c003c;
+}
+.card1{
+    display: flex;
+    width: 500px;
+    height: 600px;
+    background-color: #e6d6f2;
+    box-shadow: 2px 2px 2px 2px rgba(0,0,0,0.3);
+    /* gap: 80px; */
+    color: #3c003c;
+    padding: 20px;
+    margin-left: 100px;
+    border-radius: 20px;
+    /* gap: 100px; */
+}
+.breakfast11 img{
+    width: 200px;
+    height: 100px;
+    margin-top: 40px;
+    border-radius: 50%;
+}
+.breakfast111 img{
+    width: 250px;
+    height: 150px;
+    margin-top: 70px;
+    border-radius: 50%;
+    right: 100px;
+    position: relative;
+    
+}
+.breakfast12{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    right: 100px;
+    position: relative;
+    width: 300px;
+    /* gap: 20px; */
+}
+.after{
+    display: flex;
+    flex-direction: row;
+    margin-top: 90px;
+    position: relative;
+    right: 50px;
+}
+.card1 h1{
+    text-align: center;
+}
+.container1{
+    display: flex;
+    margin-top: 40px;
+}
+.card11{
+    display: flex;
+    width: 500px;
+    height: 600px;
+    background-color: #e6d6f2;
+    box-shadow: 2px 2px 2px 2px rgba(0,0,0,0.3);
+    /* gap: 80px; */
+    color: #3c003c;
+    padding: 20px;
+    margin-left: 100px;
+    border-radius: 20px;
+    align-items: center;
+    /* justify-content: center; */
+    /* gap: 100px; */
+}
+.card11 h1{
+    position: relative;
+    bottom: 200px;
+    width: 100%;
+    font-size: 20px;
+
+}
+.breakfast13{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    right: 200px;
+    position: relative;
+    width: 900px;
+    /* gap: 20px; */
+}
+.heading h1{
+    display: flex;
+    flex-direction: row;
+    /* left: 200px; */
+    margin-left: 100px;
+}
+.footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 95%;
+      height: 400px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  margin-top: 150px;
+  gap: 70px;
+  margin-left: 30px;
+  padding: 10px;
+  
+}
+.icon2 img{
+  width: 150px;
+  height: 200px;
+  margin-top: 50px;
+}
+.footer-img img{
+  width: 150px;
+  height: 300px;
+  margin-top: 50px;
+}
+.icon-content{
+  display: flex;
+  gap: 10px;
+}
+.icon-content h2{
+  position: relative;
+  bottom: 30px;
+}
+.content2{
+  line-height: 1;
+  
+}
+.touch img{
+  width: 50px;
+  height: 50px;
+}
+.touch{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo"><img src="logo3.png" alt="logo"></div>
+    <div class="nav-links">
+      <a href="index.html" class="home">Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"><i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <a href="login.html">
+    <div class="profile-icon"><i class="fa-solid fa-circle-user"></i></div>
+     </a>
+</div>
+<h1>Vegetarian Dishes</h1>
+<div class="container">
+    <div class="card">
+        <h1>BreakFast</h1>
+        <div class="morning">
+        <div class="breakfast">
+            <img src="tiffin-sambar-instant-pot-instagram-5-500x500.jpg" alt="tiff">
+        <img src="poori.webp" alt="poori">
+        <img src="halwa.webp" alt="halwa">
+        </div>
+        <div class="breakfast1">
+            <h2>Main Dishes</h2>
+            <p>Idly-Sambar <br>Pongal <br>Uppuma <br>Puttu Kadalai <br>Idiyappam Kuruma <br>Poori Masala <br>Dosa Verities</p>
+        <h2>Sweets</h2>
+        <p>Pinapple Kesari <br>Carrot Halwa <br>Mysore Pak <br>Jilebi <br>Laddu Boonthi</p>
+        </div>
+    </div>
+    </div>
+ <div class="card1">
+    <h1>Lunch</h1>
+    <div class="after">
+        <div class="breakfast11">
+            <img src="alldish.avif" alt="tiff">
+        <img src="idlyvada.jpg" alt="poori">
+        <img src="Pineapple_Kesari_Bhath_400.jpg" alt="halwa">
+        </div>
+        <div class="breakfast12">
+            <h2>Main Dishes</h2>
+            <p>Veg Briyani <br>Rice <br>Sambar <br>Vathal Kulambu <br>rasm<br>Curd <br>2 Poriyal <br>Pickle</p>
+        <h2>Sweets</h2>
+        <p>Pinapple Kesari <br> Carrot Halwa<br>Mysore Pak <br>Jilebi <br>Laddu Boonthi</p>
+        </div>
+    </div>
+    </div>
+</div>
+<div class="container1">
+    <div class="card">
+        <h1>Lunch</h1>
+        <div class="morning">
+        <div class="breakfast">
+            <img src="parotta.jpg" alt="tiff">
+        <img src="cutlet.jpeg" alt="poori">
+        <img src="gulab-jamun.jpg" alt="halwa">
+        </div>
+        <div class="breakfast1">
+            <h2>Main Dishes</h2>
+            <p>Parrota or Chilli Parrota <br>Veg Kuruma <br>Idiyappam Kari <br>Chappathi Gravy <br>Mini Idly-Sambar<br>Curd Rice<br>Uthappam</p>
+        <h2>Sweets</h2>
+        <p>Mysore Pak <br>Gulab Jamun</p>
+        </div>
+    </div>
+    </div>
+ <div class="card11">
+    <div class="heading">
+    <h1>Middle Snacks & Drinks</h1>
+    </div>
+    <div class="after">
+        <div class="breakfast111">
+            <img src="images (2).jfif" alt="tiff">
+            <img src="gulab-jamun.jpg" alt="gulab">
+        
+        </div>
+        <div class="breakfast13">
+            <h2>Drinks</h2>
+            <p>Masala Tea <br>Fillter Coffeee <br>Badam Milk <br>Juices</p>
+        <h2>Snacks</h2>
+        <p>Masal Bonda <br> Cakes<br>Biscuits <br>Bajji</p>
+        </div>
+    </div>
+    </div>
+</div>
+<div class="footer">
+    <div class="icon2">
+        <img src="logo3.png" alt="logo">
+    </div>
+    <div class="content">
+        <h2>Home</h2>
+        <h2>Events</h2>
+        <h2>Become a vector</h2>
+        <h2>About Us</h2>
+        <h2>Contact Us</h2>
+    </div>
+    <div class="content1">
+        <h2>Our Services</h2>
+        <h2>Wedding Events</h2>
+        <h2>Corporate Events</h2>
+        <h2>Entertainment Events</h2>
+        <h2>Sports Events</h2>
+        <h2>All Type Of Family Events</h2>
+    </div>
+    <div class="footer-img">
+        <img src="25ff8f45e3721afaab7c15cc79e74742(1).jpg" alt="image">
+    </div>
+    <div class="content2">
+        <h2>Contact:</h2>
+        <div class="icon-content">
+        <i class="fa-solid fa-location-dot"></i><h2>21,Amman Nagar, <br> RMK Road,Karur-26</h2>
+</div>
+        <div class="icon-content">
+        <i class="fa-solid fa-phone"></i><h2>Phone:+921556214566</h2>
+</div>
+        <div class="icon-content">
+        <i class="fa-regular fa-envelope"></i><h2>E-mail-Funnerevent.in</h2>
+    </div>
+    <h2>Get in Touch</h2>
+        <div class="touch">
+        
+        <img src="whatsapp-icon-free-png.webp" alt="whatsapp">
+        <img src="youtupe1.webp" alt="youtupe">
+        <img src="insta.png" alt="insta">
+        <img src="facebook-logo-hd-clipart-5.png" alt="facebook">
+    </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <title>Events</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+    body{
+              font-family:'Poppins', sans-serif;
+        }
+.navbar {
+      background-color: #3c003c;
+      padding:  20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100px;
+      border-radius: 20px;
+    }
+    
+    .logo img {
+   width: 150px;
+   height: 90px;
+   /* margin-bottom: 10px; */
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+      padding: 5px;
+      border-radius: 20px;
+    position: absolute;
+      width: 200px;
+      height: 30px;
+      font-size: 20px;
+      background-color: #3c003c;
+      color: white;
+      border:2px solid whitesmoke ;
+      right: 100px;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    position: relative;
+    color: whitesmoke;
+    margin-top: 15px;
+    left: 150px;
+}
+.container{
+    width: 90%;
+    height: 400px;
+    background-image: url("depositphotos_75818865-stock-photo-web-contact-us-concept.jpg");
+margin-top: 20px;
+margin-left:80px;
+}
+.container2{
+    display: flex;
+}
+.contactp p{
+    width: 300px;
+    /* font-weight: bold; */
+    font-size: 30px;
+    color: #3c003c;
+}
+.contactp p span{
+    color:#4a148c ;
+    font-size: 30px;
+}
+.contactp{
+    margin-left: 300px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    color: #3c003c;
+
+}
+ .form input, textarea {
+      width: 400px;
+      padding: 10px;
+      margin: 8px 0;
+      border: 2px solid #3c003c ;
+      border-radius: 4px;
+      font-size: 14px;
+      margin-left: 150px;
+      cursor: not-allowed;
+      opacity: 0.7;
+      color: black;
+    }
+    #robot{
+     width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+    right: 150px;
+    position: relative;
+}
+
+.checkbox-group1 img{
+    width: 30px;
+    height: 30px;
+}
+.checkbox-group1 {
+      display: flex;
+      align-items: center;
+      border: 2px solid #3c003c;
+      width: 400px;
+      height: 50px;
+      margin-left: 150px;
+      border-radius: 10px;
+      gap: 30px;
+}
+    .checkbox-group1 label {
+      /* margin-left: 8px; */
+      font-size: 14px;
+      position: relative;
+      right: 100px;
+      color:#3c003c ;
+    }
+    
+    button {
+      width: 300px;
+      padding: 10px;
+      background: #3c003c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: not-allowed;
+      /* opacity: 0.6; */
+     margin-left: 200px;
+     margin-top: 40px;
+    }
+    button.enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+    .slanted-line {
+  width: 500px;
+  height: 2px;
+  background-color:gray; /* Black line */
+  margin: 0 auto;
+  /* transform: rotate(-1deg); Slight slant */
+}
+.container3{
+  display: flex;
+  gap: 100px;
+  margin-left: 150px;
+  margin-top: 30px;
+  line-height: 0.9;
+}
+.container3 p{
+  font-size: 25px;
+  margin-left: 60px;
+  color: black;
+  position: relative;
+}
+.footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 95%;
+      height: 350px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  margin-top: 10px;
+  gap: 70px;
+  margin-left: 30px;
+  padding: 10px;
+  
+}
+.icon2 img{
+  width: 150px;
+  height: 200px;
+  margin-top: 50px;
+}
+.footer-img img{
+  width: 150px;
+  height: 250px;
+  margin-top: 50px;
+}
+.icon-content{
+  display: flex;
+  gap: 10px;
+}
+.icon-content h2{
+  position: relative;
+  bottom: 30px;
+}
+.content2{
+  line-height: 1;
+  
+}
+.touch img{
+  width: 50px;
+  height: 50px;
+}
+.touch{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+@media(max-width:768px){
+   body{
+     font-family:'Poppins', sans-serif;
+     
+}
+.navbar {
+      /* background-color: #3c003c; */
+      /* padding:  10px; */
+      display: flex;
+      flex-direction: column;
+    width:768px;
+      align-items: center;
+      justify-content: space-between;
+      height: 50px;
+      border-radius: 20px;
+      align-items: flex-start;
+    
+    }
+    .logo{
+        display: none;
+        opacity: 0;
+    }
+    
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      /* margin: 0 15px; */
+      font-size: 14px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+     display: none;
+     opacity: 0;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    display: none;
+    opacity: 0;
+}
+.container{
+    width: 400px;
+    height: 300px;
+    background-image: url("depositphotos_75818865-stock-photo-web-contact-us-concept.jpg");
+margin-top: 20px;
+/* margin-left:80px; */
+}
+.container2{
+    display: flex;
+    position: absolute;
+
+}
+.contactp p{
+    width: 300px;
+    /* font-weight: bold; */
+    font-size: 10px;
+    color: #3c003c;
+    display: none;
+}
+.contactp p span{
+    color:#4a148c ;
+    font-size: 10px;
+    display: none;
+}
+.contactp{
+    margin-left: 300px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    color: #3c003c;
+font-size: 15px;
+margin-top: 20px;
+}
+/* .form{
+  display: flex;
+  
+  width: 600px;
+} */
+ .form input, textarea {
+      width: 200px;
+      padding: 10px;
+      margin: 8px 0;
+      border: 2px solid #3c003c ;
+      border-radius: 4px;
+      font-size: 14px;
+      /* margin-left: 150px; */
+      cursor: not-allowed;
+      opacity: 0.7;
+      color: black;
+      margin-top: 50px;
+      display: flex;
+    }
+    #robot{
+     width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+    right: 150px;
+    position: relative;
+}
+
+.checkbox-group1 img{
+    width: 30px;
+    height: 30px;
+}
+.checkbox-group1 {
+      display: flex;
+      align-items: center;
+      border: 2px solid #3c003c;
+      width: 200px;
+      height: 50px;
+      margin-left: 20px;
+      border-radius: 10px;
+      gap: 30px;
+}
+    .checkbox-group1 label {
+      /* margin-left: 8px; */
+      font-size: 10px;
+      position: relative;
+      right: 100px;
+      color:#3c003c ;
+      margin-left: 70px;
+    }
+    .side{
+      display: none;
+    }
+    button {
+      width: 100px;
+      padding: 10px;
+      background: #3c003c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 10px;
+      cursor: not-allowed;
+      /* opacity: 0.6; */
+     /* margin-left: 200px; */
+     margin-top: 40px;
+    }
+    button.enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+    .slanted-line {
+  width: 300px;
+  height: 2px;
+  background-color:gray; /* Black line */
+  margin: 0 auto;
+  /* transform: rotate(-1deg); Slight slant */
+}
+.container3{
+  display: flex;
+  flex-direction: column;
+  /* gap: 100px;
+  margin-left: 150px; */
+  margin-top: 30px;
+  line-height: 0.9;
+}
+.container3 p{
+  font-size: 10px;
+  /* margin-left: 60px; */
+  color: black;
+  position: relative;
+}
+.map img{
+  width: 500px;
+  height: 300px;
+  margin-top: 500px;
+  margin-top: 200px;
+}
+.footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 500px;
+      height: 200px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  margin-top: 550px;
+  /* right: 10px; */
+  /* gap: 70px; */
+  /* margin-left: 30px; */
+  /* padding: 10px;
+   */
+
+}
+.icon2 img{
+  display: none;
+}
+.footer-img img{
+display: none;
+}
+.icon-content{
+  display: flex;
+  font-size: 10px;
+  position: relative;
+  right: 150px;
+  /* gap: 10px; */
+}
+.icon-content h2{
+  position: relative;
+  /* bottom: 30px; */
+  font-size: 10px;
+  margin-top: 10px;
+}
+.content h3{
+  font-size: 10px;
+  position: relative;
+  right: 70px;
+}
+.content1 h3{
+  font-size: 10px;
+  position: relative;
+  right: 70px;
+}
+.content2 h3{
+  font-size: 10px;
+}
+.touch img{
+  display: none;
+}
+.touch{
+ display: none;
+}
+}
+</style>
+</head>
+<body>
+     <div class="navbar">
+    <div class="logo"><img src="logo3.png" alt="logo"></div>
+    <div class="nav-links">
+      <a href="index.html" class="home">Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"><i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <a href="login.html">
+    <div class="profile-icon"><i class="fa-solid fa-circle-user"></i></div>
+  </a>
+  </div>
+    <div class="container">
+        </div>
+        <h1>Contact Us</h1>
+        <div class="container2">
+            <div class="contactp">
+                <p>Fill out this form and a member of our support team will <span>cantact you in 24 hours</span></p>
+            </div>
+            <div class="form">
+                <form >
+    <input type="text" placeholder="Name" disabled />
+      <input type="email" placeholder="E mail" disabled />
+      <input type="tel" placeholder="Mobile No" disabled />
+      
+      <textarea placeholder="Message" rows="5" disabled></textarea>
+ <div class="checkbox-group1">
+        <input type="checkbox" id="robot" disabled />
+        <label for="robot">I Am Not a Robot</label>
+        <img src="robort.jpg" alt="ropot">
+      </div>
+
+      <button type="submit" id="submitBtn" disabled>Contact Us</button>
+                </form>
+            </div>
+</div>
+<div class="container3">
+  <div class="side">
+    <h1>Our Office</h1>
+      <div class="slanted-line"></div>
+<p>E-mail-funnerevent.in</p>
+<p>Contact-+91986532470</p>
+<p>21,Amman Nagar, <br>RMK Road, <br>Karur-26</p>
+  </div>
+  <div class="map">
+    <img src="unnamed.jpg" alt="map">
+    <button>Get Direction</button>
+  </div>
+</div>
+ <div class="footer">
+    <div class="icon2">
+        <img src="logo3.png" alt="logo">
+    </div>
+    <div class="content">
+        <h3>Home</h3>
+        <h3>Events</h3>
+        <h3>Become a vector</h3>
+        <h3>About Us</h3>
+        <h3>Contact Us</h3>
+    </div>
+    <div class="content1">
+        <h3>Our Services</h3>
+        <h3>Wedding Events</h3>
+        <h3>Corporate Events</h3>
+        <h3>Entertainment Events</h3>
+        <h3>Sports Events</h3>
+        <h3>All Type Of Family Events</h3>
+    </div>
+    <div class="footer-img">
+        <img src="25ff8f45e3721afaab7c15cc79e74742(1).jpg" alt="image">
+    </div>
+    <div class="content2">
+        <h3>Contact:</h3>
+        <div class="icon-content">
+        <i class="fa-solid fa-location-dot"></i><h3>21,Amman Nagar, <br> RMK Road,Karur-26</h3>
+</div>
+        <div class="icon-content">
+        <i class="fa-solid fa-phone"></i><h3>Phone:+921556214566</h3>
+</div>
+        <div class="icon-content">
+        <i class="fa-regular fa-envelope"></i><h3>E-mail-Funnerevent.in</h3>
+    </div>
+    <h3>Get in Touch</h3>
+        <div class="touch">
+        
+        <img src="whatsapp-icon-free-png.webp" alt="whatsapp">
+        <img src="youtupe1.webp" alt="youtupe">
+        <img src="insta.png" alt="insta">
+        <img src="facebook-logo-hd-clipart-5.png" alt="facebook">
+    </div>
+    </div>
+</div>
+</body>
+</html>

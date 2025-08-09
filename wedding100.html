@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wedding</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+       body{
+              font-family:'Poppins', sans-serif;
+        }
+.navbar {
+      background-color: #3c003c;
+      padding:  20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100px;
+      border-radius: 20px;
+      /* margin-top: 50px; */
+    }
+    .logo{
+        width: 70px;
+        height: 50px;
+    }
+    .logo img {
+   width: 150px;
+   height: 90px;
+   margin-bottom: 10px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+      padding: 5px;
+      border-radius: 20px;
+    position: absolute;
+      width: 200px;
+      height: 30px;
+      font-size: 20px;
+      background-color: #3c003c;
+      color: white;
+      border:2px solid whitesmoke ;
+      right: 100px;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    position: relative;
+    color: whitesmoke;
+    margin-top: 15px;
+    left: 190px;
+    
+}
+.container{
+  position: absolute;
+  /* top: 0; */
+  /* left: 0; */
+  width: 100%;
+  height: 600px;
+  background: url("haldi1.webp") no-repeat center/cover;
+  z-index: 0;
+  margin-top: 30px;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto; /* Enable vertical scroll */
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.6); /* Semi-transparent white */
+  z-index: 1;
+}
+.container2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:600px ;
+    width: 100%;
+    gap: 70px;
+}
+.para h1{
+    width: 300px;
+    /* list-style: 1; */
+    position: relative;
+    right: 200px;
+    font-size: 40px;
+    color: whitesmoke;
+}
+.para h1 span{
+    color: darkred;
+    
+}
+/* .form{
+gap: 70px;
+position: relative;
+} */
+ .form input{
+    width: 400px;
+    height: 40px;
+    border: 2px solid #3c003c;
+    border-radius: 10px;
+    background-color: white;
+ }
+.form input::placeholder{
+    color: black;        /* Change color */
+  font-size: 20px; 
+  opacity: 1;
+}
+.custom-select {
+  width: 220px;
+  position: relative;
+  font-family: sans-serif;
+}
+
+.select-box {
+  background: #fff;
+  border: 2px solid #3c003c;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  width: 400px;
+  height: 30px;
+  font-size: 20px;
+  
+}
+
+.options-container {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border: 2px solid ;
+  border-top: none;
+  background: #fff;
+  z-index: 10;
+}
+
+.option {
+  padding: 10px;
+  cursor: pointer;
+}
+
+ #robot{
+     width: 40px;
+    height: 30px;
+    border: 5px solid #3c003c;
+    /* right: 150px; */
+    position: relative;
+}
+
+.checkbox-group1 img{
+    width: 30px;
+    height: 30px;
+    margin-left: 30px;
+}
+.checkbox-group1 {
+      display: flex;
+      align-items: center;
+      border: 2px solid #3c003c;
+      width: 420px;
+      height: 50px;
+      /* margin-left: 150px; */
+      border-radius: 10px;
+      gap: 30px;
+      background-color: white;
+      margin-top: 20px;
+}
+    .checkbox-group1 label {
+      /* margin-left: 8px; */
+      font-size: 20px;
+      position: relative;
+      /* right: 100px; */
+
+      color: black;
+    }
+     button {
+      width: 300px;
+      padding: 10px;
+      background: #3c003c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: not-allowed;
+      /* opacity: 0.6; */
+     margin-left: 60px;
+     margin-top: 40px;
+    }
+    button.enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+    .container3{
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat(4,1fr);
+        justify-content: center;
+        /* gap: 30px; */
+        
+    }
+   
+    .card img{
+        width: 300px;
+        height: 200px;
+        border-radius: 10px;
+    margin-left: 70px;
+    
+    }
+    .card h3{
+        text-align: center;
+    }
+    .head1{
+        text-align: center;
+        color: #3c003c;
+    }
+    .footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 95%;
+      height: 350px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  margin-top: 10px;
+  gap: 70px;
+  margin-left: 30px;
+  padding: 10px;
+  
+}
+.icon2 img{
+  width: 150px;
+  height: 200px;
+  margin-top: 50px;
+}
+.footer-img img{
+  width: 150px;
+  height: 250px;
+  margin-top: 50px;
+}
+.icon-content{
+  display: flex;
+  gap: 10px;
+}
+.icon-content h2{
+  position: relative;
+  bottom: 30px;
+}
+.content2{
+  line-height: 1;
+  
+}
+.touch img{
+  width: 50px;
+  height: 50px;
+}
+.touch{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+.card-content a{
+  text-decoration: none;
+  color: black;
+}
+.card-toggle {
+  /* width: 300px; */
+  /* border: 2px solid #444; */
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.card-toggle:hover {
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.card-toggle input {
+  display: none;
+  opacity: 0;
+}
+
+.card-content {
+  padding: 20px;
+  background-color:lightcoral;
+  transition: max-height 0.5s ease;
+  /* max-height: 0; */
+  overflow: hidden;
+  display: none;
+  width: 120px;
+  height: 120px;
+  text-decoration: none;
+  color: black;
+}
+.card-toggle input:checked ~ .card-content {
+  max-height: 200px; /* adjust based on content */
+  display: block;
+}
+@media(max-width:768px){
+  body{
+     font-family:'Poppins', sans-serif;
+     
+}
+.navbar {
+      /* background-color: #3c003c; */
+      /* padding:  10px; */
+      display: flex;
+      flex-direction: column;
+    width:768px;
+      align-items: center;
+      justify-content: space-between;
+      height: 50px;
+      border-radius: 20px;
+      align-items: flex-start;
+    
+    }
+    .logo{
+        display: none;
+        opacity: 0;
+    }
+    
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      /* margin: 0 15px; */
+      font-size: 14px;
+    }
+    .nav-links a:hover {
+      color: red;
+    }
+    .search-bar input {
+     display: none;
+     opacity: 0;
+    }
+    .profile-icon {
+      color: white;
+      font-size: 24px;
+      margin-left: 20px;
+    }
+.nav-links .home{
+    color:#00ff00;
+}
+.search-bar .fa-magnifying-glass{
+    display: none;
+    opacity: 0;
+}
+.container{
+  position: absolute;
+  /* top: 0; */
+  /* left: 0; */
+  width: 500px;
+  height: 300px;
+  background: url("haldi1.webp") no-repeat center/cover;
+  z-index: 0;
+  margin-top: 30px;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto; /* Enable vertical scroll */
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.6); /* Semi-transparent white */
+  z-index: 1;
+}
+.container2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:300px ;
+    width: 100%;
+    /* gap: 70px; */
+}
+.para h1{
+   display: none;
+}
+.para h1 span{
+  display: none;
+    
+}
+/* .form{
+gap: 70px;
+position: relative;
+} */
+ .form input{
+    width: 150px;
+    height: 20px;
+    border: 2px solid #3c003c;
+    border-radius: 10px;
+    background-color: white;
+    margin-top: 10px;
+ }
+.form input::placeholder{
+    color: black;        /* Change color */
+  font-size: 10px; 
+  opacity: 1;
+}
+.custom-select {
+  width: 150px;
+  position: relative;
+  
+}
+
+.select-box {
+  background: #fff;
+  border: 2px solid #3c003c;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  width: 150px;
+  height: 20px;
+  font-size: 10px;
+  
+}
+
+.options-container {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border: 2px solid ;
+  border-top: none;
+  background: #fff;
+  z-index: 10;
+}
+
+.option {
+  padding: 10px;
+  cursor: pointer;
+}
+
+ #robot{
+     width: 20px;
+    height: 30px;
+    border: 5px solid #3c003c;
+    /* right: 150px; */
+    position: relative;
+}
+
+.checkbox-group1 img{
+    width: 10px;
+    height: 10px;
+    margin-left: 10px;
+}
+.checkbox-group1 {
+      display: flex;
+      align-items: center;
+      border: 2px solid #3c003c;
+      width: 150px;
+      height: 50px;
+      /* margin-left: 150px; */
+      border-radius: 10px;
+      gap: 30px;
+      background-color: white;
+      margin-top: 20px;
+}
+    .checkbox-group1 label {
+      /* margin-left: 8px; */
+      font-size: 10px;
+      position: relative;
+      /* right: 100px; */
+
+      color: black;
+    }
+     button {
+      width: 100px;
+      padding: 10px;
+      background: #3c003c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 10px;
+      cursor: not-allowed;
+      /* opacity: 0.6; */
+     margin-left: 40px;
+     margin-top: 40px;
+    }
+    button.enabled {
+      cursor: pointer;
+      opacity: 1;
+    }
+    .container3{
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat(4,1fr);
+        justify-content: center;
+        /* gap: 30px; */
+        
+    }
+   
+    .card img{
+        width: 100px;
+        height: 100px;
+        border-radius: 10px;
+    margin-left: 70px;
+    
+    }
+    .card h3{
+        text-align: center;
+        font-size: 10px;
+        margin-left: 50px;
+    }
+    .head1{
+        text-align: center;
+        color: #3c003c;
+        font-size: 10px;
+    }
+    .footer{
+  display: flex;
+  /* flex-direction: column; */
+      width: 500px;
+      height: 200px;
+  background-color: #3c003c;
+  border-radius: 20px;
+  color: white;
+  position: absolute;
+  /* margin-top: 150px; */
+  /* right: 10px; */
+  /* gap: 70px; */
+  /* margin-left: 30px; */
+  /* padding: 10px;
+   */
+
+}
+.icon2 img{
+  display: none;
+}
+.footer-img img{
+display: none;
+}
+.icon-content{
+  display: flex;
+  font-size: 10px;
+  position: relative;
+  right: 150px;
+  /* gap: 10px; */
+}
+.icon-content h2{
+  position: relative;
+  /* bottom: 30px; */
+  font-size: 10px;
+  margin-top: 10px;
+}
+.content1 h3{
+  font-size: 10px;
+  position: relative;
+  right: 70px;
+}
+.content11 h3{
+  font-size: 10px;
+  position: relative;
+  right: 70px;
+}
+.content2 h3{
+  font-size: 10px;
+}
+.touch img{
+  display: none;
+}
+.touch{
+ display: none;
+}
+}
+
+</style>
+</head>
+<body>
+
+    
+     <div class="navbar">
+    <div class="logo"><img src="logo3.png" alt="logo"></div>
+    <div class="nav-links">
+      <a href="index.html" class="home">Home</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About Us</a>
+      <a href="vendor.html">Become a Vendor</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"><i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <a href="login.html">
+    <div class="profile-icon"><i class="fa-solid fa-circle-user"></i></div>
+     </a>
+</div>
+<div class="container"></div>
+<div class="content">
+    <div class="container2">
+        <div class="para">
+        <h1>YOUR PERFECT WEDDING, METICULOUSLY PLANNED AND <span>BEAUTIFULLY EXECUTED</span></h1>
+    </div>
+    <div class="form">
+        <form>
+            <input type="text" placeholder="Tharika" disabled><br><br>
+            <input type="email" placeholder="tharika@gmail.com" disabled><br><br>
+            <input type="number" placeholder="12345697870" disabled><br><br>
+            <input type="text" placeholder="Wedding Event" disabled><br><br>
+        
+<!-- <select id="attendees">
+  <option value="less_than_100">Less than 100</option>
+  <option value="100_500">100 - 500</option>
+  <option value="more_than_500">More than 500</option>
+  <option value="more_than_1000">More Than 1000</option>
+  
+</select> -->
+<div class="custom-select">
+  <div class="select-box">
+    <span class="selected">Select Number of Attendees</span><br><br>
+    <div class="options-container">
+      <div class="option" disabled="">Less than 100</div>
+      <div class="option">100 - 500</div>
+      <div class="option" disabled>More than 500</div>
+      <div class="option" disabled>More Than 1000</div>
+    </div>
+  </div>
+</div>
+ <div class="checkbox-group1">
+        <input type="checkbox" id="robot" disabled />
+        <label for="robot">I Am Not a Robot</label>
+        <img src="robort.jpg" alt="ropot">
+      </div>
+      <button type="submit" id="submitBtn" disabled>Get a Free Consultation</button>
+        </form>
+
+    </div>
+    </div>
+</div>
+<div class="head1">
+    <h1>Our Offerings</h1>
+</div>
+<div class="container3">
+    <div class="card">
+        <img src="istockphoto-1340256496-612x612.jpg" alt="planner">
+        <h3>Wedding Planner</h3>
+    </div>
+     <div class="card">
+      <a href="wedding.html">
+        <img src="wedding-5.jpg" alt="planner"></a>
+        <h3>Wedding Decor</h3>
+    </div>
+     <div class="card">
+        <img src="festal-events-h-thumb.jpg" alt="planner">
+        <h3>Hospitality</h3>
+    </div>
+     <div class="card">
+        <img src="3.jpg" alt="planner">
+        <h3>Logistics</h3>
+    </div>
+     <div class="card">
+        <img src="wedding-videography-services-1505984902-3342095.jpeg" alt="planner">
+        <h3>Photography & Videography</h3>
+    </div>
+     <div class="card">
+        <img src="2.jpg" alt="planner">
+        <h3>Artist Management</h3>
+    </div>
+     <div class="card">
+        <img src="Types-of-Accommodations-in-Tourism.jpg" alt="planner">
+        <h3>Accommodation</h3>
+    </div>
+     <div class="card">
+       <label class="card-toggle">
+  <input type="checkbox" />
+        <img src="download (1).jfif" alt="planner">
+        <h3>Veg & Non Veg catering</h3>
+        <div class="card-content">
+          <a href="veg.html">
+  <p>Vegetarian </p></a>
+  <a href="nonveg.html">
+  <p>Non Veg</p></a>
+  </div>
+    </div>
+  </label>
+     <div class="card">
+        <img src="margpink.jpg" alt="planner">
+        <h3>Dress</h3>
+    </div>
+     <div class="card">
+        <img src="wedni8.webp" alt="planner">
+        <h3>Wedding Location</h3>
+    </div>
+     <div class="card">
+        <img src="product-jpeg.jpg" alt="planner">
+        <h3>Return Gifts</h3>
+    </div>
+     <div class="card">
+        <img src="mehandi.jpg" alt="planner">
+        <h3>Makeup Artist</h3>
+    </div>
+     
+</div>
+<div class="footer">
+    <div class="icon2">
+        <img src="logo3.png" alt="logo">
+    </div>
+    <div class="content11">
+        <h3>Home</h3>
+        <h3>Events</h3>
+        <h3>Become a vector</h3>
+        <h3>About Us</h3>
+        <h3>Contact Us</h3>
+    </div>
+    <div class="content1">
+        <h3>Our Services</h3>
+        <h3>Wedding Events</h3>
+        <h3>Corporate Events</h3>
+        <h3>Entertainment Events</h3>
+        <h3>Sports Events</h3>
+        <h3>All Type Of Family Events</h3>
+    </div>
+    <div class="footer-img">
+        <img src="25ff8f45e3721afaab7c15cc79e74742(1).jpg" alt="image">
+    </div>
+    <div class="content2">
+        <h3>Contact:</h3>
+        <div class="icon-content">
+        <i class="fa-solid fa-location-dot"></i><h3>21,Amman Nagar, <br> RMK Road,Karur-26</h3>
+</div>
+        <div class="icon-content">
+        <i class="fa-solid fa-phone"></i><h3>Phone:+921556214566</h3>
+</div>
+        <div class="icon-content">
+        <i class="fa-regular fa-envelope"></i><h3>E-mail-Funnerevent.in</h3>
+    </div>
+    <h3>Get in Touch</h3>
+        <div class="touch">
+        
+        <img src="whatsapp-icon-free-png.webp" alt="whatsapp">
+        <img src="youtupe1.webp" alt="youtupe">
+        <img src="insta.png" alt="insta">
+        <img src="facebook-logo-hd-clipart-5.png" alt="facebook">
+    </div>
+    </div>
+</div>
+    <script>
+        const selectBox = document.querySelector('.select-box');
+const optionsContainer = document.querySelector('.options-container');
+const selected = document.querySelector('.selected');
+const options = document.querySelectorAll('.option');
+
+selectBox.addEventListener('click', () => {
+  optionsContainer.style.display = optionsContainer.style.display === 'block' ? 'none' : 'block';
+});
+
+options.forEach(option => {
+  option.addEventListener('click', () => {
+    selected.textContent = option.textContent;
+    optionsContainer.style.display = 'none';
+  });
+});
+    </script>
+</body>
+</html>
